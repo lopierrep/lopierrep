@@ -3,6 +3,10 @@
 I build gameplay systems in **Unreal Engine 5 (C++)** and **UEFN (Verse)**:
 combat, economies, multiplayer and VR.
 
+**[See my portfolio](https://christianlopierre.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/christian-lopierre-a8b6b4174/) · [YouTube](https://www.youtube.com/@kuroraikiri6343) · lopierrep@gmail.com
+
+Open to full-time and freelance gameplay roles, remote or relocating to Japan.
+
 - 10 production titles, including Fortnite islands for Mattel, Hasbro, Bandai Namco and Twitch
 - Built the original prototype of *Cook for Moonface*, which went on to win an Epic MegaGrant
 - Spanish (native), English (fluent), Japanese (JLPT N3)
@@ -16,9 +20,4 @@ combat, economies, multiplayer and VR.
 | [Cook for Moonface](https://www.fortnite.com/@monkeylabs/0896-8813-7955) | Dead Monkey | Gameplay Programmer: original prototype, later awarded an Epic MegaGrant |
 | [Guess Who? Board Game](https://www.fortnite.com/@looknorthworld/7387-6907-3174) | Hasbro | Gameplay Programmer: game loop, UI, localization |
 
-These games were built in UEFN and versioned outside GitHub, so their code is not here.
-
-Most of my work is under NDA or in private repositories.
-You can see it here: **[christianlopierre.vercel.app](https://christianlopierre.vercel.app)**
-
-[LinkedIn](https://www.linkedin.com/in/christian-lopierre-a8b6b4174/) · [YouTube](https://www.youtube.com/@kuroraikiri6343) · lopierrep@gmail.com
+Client code is under NDA and versioned outside GitHub, so it is not here. The portfolio shows the full list of games and what I built in each one.
